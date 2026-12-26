@@ -1,4 +1,4 @@
-
+<img width="866" height="496" alt="image" src="https://github.com/user-attachments/assets/71ef7d8f-bf32-4422-92e9-cc9d1378bfec" />
 # Hi, I'm Joel Dsouza 👋
 
 ### Business Analyst | PMO Professional | Business Analytics
@@ -34,7 +34,7 @@
 ## Portfolio Roadmap
 
 | Project | Technologies | Status |
-|---|---|---|
+| [Bank Term Deposit Prediction](https://github.com/joeldsouza14/Banking-ML-Analytics) | Python, XGBoost, SHAP | Completed |
 | Intelligent PMO Dashboard | Power BI, SQL | Planned |
 | Retail Sales Analytics | Python, SQL | Planned |
 | Banking Credit Risk Analysis | Python, ML | Planned |
